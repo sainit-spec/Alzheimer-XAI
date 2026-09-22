@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# MRI / medical imaging
+*.nii
+*.nii.gz
+*.img
+*.hdr
+
+# Raw / processed datasets
+data/raw/
+data/processed/
+processed/
+extracted/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
